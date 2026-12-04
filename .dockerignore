@@ -1,0 +1,12 @@
+.git
+.env
+.venv
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+saints_of_bharath/Lib/
+saints_of_bharath/Scripts/
+saints_of_bharath/pyvenv.cfg
+saints_of_bharath/CACHEDIR.TAG
