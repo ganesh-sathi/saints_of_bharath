@@ -11,3 +11,6 @@ wheels/
 
 # Local environment variables and secrets
 .env
+
+# Local SQLite database (seeded from data/saints.json)
+data/saints.db
